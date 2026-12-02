@@ -14,16 +14,17 @@
     "tidy-clean": "rm -rf build"
   },
   "dependencies": {
-    "@ons/design-system": "^67.0.6",
+    "@ons/design-system": "^73.10.0",
     "@ons/prototype-kit": "https://github.com/ONSdigital/prototype-kit#v1.0.15",
-    "govuk-frontend": "^4.6.0",
-    "gulp": "^4.0.2"
+    "govuk-frontend": "^6.5.0",
+    "gulp": "^5.0.1"
   },
   "resolutions": {
     "browserify": "^17.0.1",
     "crypto-browserify": "^3.12.1",
     "sha.js": "^2.4.12",
-    "pbkdf2": "^3.1.6",
+    "pbkdf2": "^3.1.7",
+    "@ons/prototype-kit/@babel/core": "7.29.7",
     "@ons/prototype-kit/postcss": "^8.5.18",
     "@ons/prototype-kit/brace-expansion": "^5.0.9",
     "engine.io": "^6.6.7",
