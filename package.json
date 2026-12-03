@@ -20,6 +20,7 @@
     "gulp": "^4.0.2"
   },
   "resolutions": {
+    "postcss-selector-parser": "6.1.5",
     "source-map-js": "1.2.4",
     "browserify": "^17.0.1",
     "crypto-browserify": "^3.12.1",
