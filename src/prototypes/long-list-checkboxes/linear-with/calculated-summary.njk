@@ -35,6 +35,15 @@ layout: long-list-checkboxes/views/_main
 {% block main %}
 
 <script>
+  function fixedHTML(value){
+            return String(value)
+                .replace(/&/g,"&amp;")
+                .replace(/</g,"&lt;")
+                .replace(/>/g,"&gt;")
+                .replace(/"/g,"&quot;")
+                .replace(/'/g,"&#39;")
+        }
+
   // Step 1: Retrieve the stored string from localStorage
   const storedValue = localStorage.getItem('ddvalue');
 
@@ -53,8 +62,8 @@ layout: long-list-checkboxes/views/_main
       <div class="ons-summary__items">`);
 
   for (var i = 0; i < parsedValue.length; i++) {
-    const itemName = parsedValue[i][0];
-    const itemValue = parsedValue[i][1];
+    const itemName = fixedHTML(parsedValue[i][0]);
+    const itemValue = fixedHTML(parsedValue[i][1]);
 
     document.write(`
         <div class="ons-summary__item">

@@ -14,18 +14,20 @@
     "tidy-clean": "rm -rf build"
   },
   "dependencies": {
-    "@ons/design-system": "^67.0.6",
+    "@ons/design-system": "^73.10.0",
     "@ons/prototype-kit": "https://github.com/ONSdigital/prototype-kit#v1.0.15",
     "govuk-frontend": "^4.6.0",
     "gulp": "^4.0.2"
   },
   "resolutions": {
+    "postcss-selector-parser": "6.1.5",
+    "source-map-js": "1.2.4",
     "browserify": "^17.0.1",
     "crypto-browserify": "^3.12.1",
     "sha.js": "^2.4.12",
     "pbkdf2": "^3.1.6",
     "@ons/prototype-kit/postcss": "^8.5.18",
-    "@ons/prototype-kit/brace-expansion": "^5.0.9",
+    "@ons/prototype-kit/brace-expansion": "^5.1.2",
     "engine.io": "^6.6.7",
     "ws": "^8.21.0",
     "minimatch": "^10.2.1",
@@ -34,6 +36,5 @@
     "micromatch": "^4.0.8",
     "braces": "^3.0.3",
     "immutable": "^4.3.9"
-
   }
 }
