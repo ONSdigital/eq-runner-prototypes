@@ -353,12 +353,10 @@
   dependencies:
     eslint-scope "5.1.1"
 
-"@ons/design-system@^74.1.1":
-  version "74.1.1"
-  resolved "https://registry.yarnpkg.com/@ons/design-system/-/design-system-74.1.1.tgz#3821e2f9a58845a43498162043016697c09a38ff"
-  integrity sha512-uum60drKCm0tLLItglEfdcjMakqE0oIwC/M3f/UTCJaV9hpP9ODtjsx7C5mj/NxEyFMJPos4v+oBTmal/6FRAA==
-  dependencies:
-    highcharts "12.6.2"
+"@ons/design-system@^67.0.6":
+  version "67.2.0"
+  resolved "https://registry.yarnpkg.com/@ons/design-system/-/design-system-67.2.0.tgz#e267de9ca9959c4a31ad5c36476270605760c5d7"
+  integrity sha512-RonBj7ZpCTqynVs6d2simJlVvMLhD7v6LXvocBqHm2vE6aZKoEmnqql03c/WeGlwcR2g0nej3I66/pfI/ebqCw==
 
 "@ons/prototype-kit@https://github.com/ONSdigital/prototype-kit#v1.0.15":
   version "1.0.6"

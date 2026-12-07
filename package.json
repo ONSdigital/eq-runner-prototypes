@@ -14,10 +14,10 @@
     "tidy-clean": "rm -rf build"
   },
   "dependencies": {
-    "@ons/design-system": "^74.1.1",
+    "@ons/design-system": "^67.0.6",
     "@ons/prototype-kit": "https://github.com/ONSdigital/prototype-kit#v1.0.15",
     "govuk-frontend": "^4.6.0",
-    "gulp": "^5.0.1"
+    "gulp": "^4.0.2"
   },
   "resolutions": {
     "postcss-selector-parser": "6.1.5",
