@@ -52,6 +52,15 @@ layout: long-list-checkboxes/views/_main
         </div>
     </div>
    <script>
+    function fixedHTML(value) {
+        return String(value)
+            .replace(/&/g, "&amp;")
+            .replace(/</g, "&lt;")
+            .replace(/>/g, "&gt;")
+            .replace(/"/g, "&quot;")
+            .replace(/'/g, "&#39;");
+    }
+
     // Initialize current position
     var currentPosition = 0;
 
@@ -71,7 +80,7 @@ layout: long-list-checkboxes/views/_main
 
             // Add items to the view
             for (var i = 0; i < results.length; i++) {
-                var item = results[i];
+                var item = fixedHTML(results[i]);
                 var listItem = document.createElement('div');
                 listItem.className = 'ons-summary__item';
                 listItem.innerHTML = `

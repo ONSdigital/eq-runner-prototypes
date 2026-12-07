@@ -38,6 +38,15 @@ layout: long-list-checkboxes/views/_main
     <h1 class="ons-u-fs-xl">You have provided information for 4 categories of goods or services.</h1>
 
     <script>
+        function fixedHTML(value){
+            return String(value)
+                .replace(/&/g,"&amp;")
+                .replace(/</g,"&lt;")
+                .replace(/>/g,"&gt;")
+                .replace(/"/g,"&quot;")
+                .replace(/'/g,"&#39;")
+        }
+
         var results = localStorage.getItem("ddvalue");
         if (results) {
             // Parse the JSON if there's data
@@ -52,6 +61,7 @@ layout: long-list-checkboxes/views/_main
             for (var i = 0; i < results.length; i++) {
                 // Check if the current result is an array
                 if (results[i]) {
+                    var fixedResult = fixedHTML(results[i]);
                     console.log('new result');
                     // Check if it's the first item
                     if (i === 0) {
@@ -66,7 +76,7 @@ layout: long-list-checkboxes/views/_main
                                         </svg>
                                       </span>
                                     <div class="ons-summary__item--text ons-summary__item-title--text">
-                                    ${results[i]}
+                                    ${fixedResult}
                                     </div>
                                     </dt>
                                 </dl>
@@ -78,7 +88,7 @@ layout: long-list-checkboxes/views/_main
                                 <dl class="ons-summary__row">
                                     <dt class="ons-summary__item-title">
                                         <div class="ons-summary__item--text ons-summary__item-title--text" style="padding-left:0!important;">
-                                        ${results[i]}
+                                        ${fixedResult}
                                         </div>
                                     </dt>
                                 </dl>

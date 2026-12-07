@@ -45,6 +45,15 @@ layout: long-list-checkboxes/views/_main
     }}
 
 <script>
+function fixedHTML(value){
+            return String(value)
+                .replace(/&/g,"&amp;")
+                .replace(/</g,"&lt;")
+                .replace(/>/g,"&gt;")
+                .replace(/"/g,"&quot;")
+                .replace(/'/g,"&#39;")
+        }
+        
 var results = localStorage.getItem("ddvalue");
 if (results) {
     // Parse the JSON if there's data
@@ -57,6 +66,7 @@ if (results) {
             <div class="ons-summary__items">`);
 
     for (var i = 0; i < results.length; i++) {
+        var fixedResult = fixedHTML(results[i]);
         // Check if the current result is an array
         if (results[i]) {
             console.log('new result');
@@ -64,7 +74,7 @@ if (results) {
                 <div class="ons-summary__item">
                     <dl class="ons-summary__row">
                         <dt class="ons-summary__item-title">
-                            ${results[i]}
+                            ${fixedResult}
                         </dt>
                     </dl>
                 </div>`);
